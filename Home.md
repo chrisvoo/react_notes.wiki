@@ -1,1 +1,1 @@
-Welcome to the react_notes wiki!
+* [React docs](https://facebook.github.io/react/docs/hello-world.html): summarized in [[React docs summarized|React-docs-summarized]]

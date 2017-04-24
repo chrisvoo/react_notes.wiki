@@ -8,3 +8,4 @@ Code Pens
 * [Conditional rendering](https://codepen.io/chrisvoo/pen/xdEOLE)
 * [Preventing component rendering](https://codepen.io/chrisvoo/pen/XRjKxK)
 * [Key usage example](https://codepen.io/chrisvoo/pen/gWwMJQ)
+* [Controlled component](https://codepen.io/chrisvoo/pen/ybaMKM)

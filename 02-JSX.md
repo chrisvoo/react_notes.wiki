@@ -27,7 +27,7 @@ const element = <img src={user.avatarUrl}></img>;
 ```
 
 ## Lists and keys
-You can build collections of elements and include them in JSX using curly braces {}. Keys help React identify which items have changed, are added, or are removed:
+You can build collections of elements and include them in JSX using curly braces {}. Keys help React identify which items have changed, are added, or are removed and must only be unique among siblings:
 ```jsx
 function NumberList(props) {
   const numbers = props.numbers;

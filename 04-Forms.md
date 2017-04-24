@@ -1,4 +1,8 @@
-Default behaviour is submit without any javascript handler. In HTML, form elements such as <input>, <textarea>, and <select> typically maintain their own state and update it based on user input. In React, mutable state is typically kept in the state property of components, and only updated with setState(). React component that renders a form also controls what happens in that form on subsequent user input. An input form element whose value is controlled by React in this way is called a _controlled component_.
+Default behaviour is submit without any javascript handler. In HTML, form elements such as <input>, <textarea>, and <select> typically maintain their own state and update it based on user input. In React, mutable state is typically kept in the state property of components, and only updated with setState().
+
+## Controlled Components
+React component that renders a form also controls what happens in that form on subsequent user input. An input form element whose value is controlled by React in this way is called a _controlled component_. A form element becomes "controlled" if you set its value via a prop.
+
 ```jsx
 class NameForm extends React.Component {
   constructor(props) {
@@ -46,3 +50,37 @@ handleInputChange(event) {
     });
 }
 ```
+
+## Uncontrolled components
+Data is handled by the DOM itself. To write an uncontrolled component, instead of writing an event handler for every state update, you can use a ref to get form values from the DOM.
+```jsx
+class NameForm extends React.Component {
+  constructor(props) {
+    super(props);
+    this.handleSubmit = this.handleSubmit.bind(this);
+  }
+
+  handleSubmit(event) {
+    alert('A name was submitted: ' + this.input.value);
+    event.preventDefault();
+  }
+
+  render() {
+    return (
+      <form onSubmit={this.handleSubmit}>
+        <label>
+          Name:
+          <input type="text" ref={(input) => this.input = input} />
+        </label>
+        <input type="submit" value="Submit" />
+      </form>
+    );
+  }
+}
+```
+
+In the controlled way, your data (state) and UI (inputs) are always in sync. The state gives the value to the input, and the input asks the Form to change the current value. This also means that the form component can respond to input changes immediately; for example, by:
+* in-place feedback, like validations
+* disabling the button unless all fields have valid data
+* enforcing a specific input format, like credit card numbers
+But if you don’t need any of that and consider uncontrolled to be simpler, go for it.

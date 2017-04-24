@@ -31,3 +31,5 @@ class NameForm extends React.Component {
   }
 }
 ```
+* `textarea`: In HTML, a <textarea> element defines its text by its children, In React, it uses a value attribute instead.
+* `select`: React, instead of using `selected` attribute, uses a value attribute on the root select tag.

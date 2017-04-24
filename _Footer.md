@@ -7,3 +7,4 @@ Code Pens
 * [Events](http://codepen.io/chrisvoo/pen/PmZRJr)
 * [Conditional rendering](https://codepen.io/chrisvoo/pen/xdEOLE)
 * [Preventing component rendering](https://codepen.io/chrisvoo/pen/XRjKxK)
+* [Key usage example](https://codepen.io/chrisvoo/pen/gWwMJQ)

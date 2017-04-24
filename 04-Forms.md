@@ -33,3 +33,16 @@ class NameForm extends React.Component {
 ```
 * `textarea`: In HTML, a <textarea> element defines its text by its children, In React, it uses a value attribute instead.
 * `select`: React, instead of using `selected` attribute, uses a value attribute on the root select tag.
+
+You can handle multiple elements by using variables' names equal to fields' names and setting their state like this way:
+```jsx
+handleInputChange(event) {
+    const target = event.target;
+    const value = target.type === 'checkbox' ? target.checked : target.value;
+    const name = target.name;
+
+    this.setState({
+      [name]: value
+    });
+}
+```

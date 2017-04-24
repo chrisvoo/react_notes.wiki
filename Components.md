@@ -35,7 +35,7 @@ You can convert a functional component like Clock to a class in five steps:
 * Move the body of the function into the render() method.
 * Replace props with this.props in the render() body.
 * Delete the remaining empty function declaration.
-If you don't use something in render(), it shouldn't be in the state.
+If you don't use something in `render()`, it shouldn't be in the state.
 
 Example:
 

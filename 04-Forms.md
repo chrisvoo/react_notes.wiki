@@ -37,6 +37,7 @@ class NameForm extends React.Component {
 ```
 * `textarea`: In HTML, a <textarea> element defines its text by its children, In React, it uses a value attribute instead.
 * `select`: React, instead of using `selected` attribute, uses a value attribute on the root select tag.
+* `radio` and `checkbox`: to access the current value in the handler, do `event.target.checked`
 
 You can handle multiple elements by using variables' names equal to fields' names and setting their state like this way:
 ```jsx
@@ -83,4 +84,22 @@ In the controlled way, your data (state) and UI (inputs) are always in sync. The
 * in-place feedback, like validations
 * disabling the button unless all fields have valid data
 * enforcing a specific input format, like credit card numbers
-But if you don’t need any of that and consider uncontrolled to be simpler, go for it.
+But if you don’t need any of that and consider uncontrolled to be simpler, go for it. 
+With an uncontrolled component, you often want React to specify the initial value, but leave subsequent updates uncontrolled. To handle this case, you can specify a `defaultValue` (`defaultChecked` for radio and checkbox) attribute instead of value:
+
+```jsx
+render() {
+  return (
+    <form onSubmit={this.handleSubmit}>
+      <label>
+        Name:
+        <input
+          defaultValue="Bob"
+          type="text"
+          ref={(input) => this.input = input} />
+      </label>
+      <input type="submit" value="Submit" />
+    </form>
+  );
+}
+```

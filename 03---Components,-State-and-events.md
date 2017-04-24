@@ -131,3 +131,39 @@ this.setState(function(prevState, props) {
 ```
 3. State Updates are Merged: when you call setState(), React merges the object you provide into the current state. The merging is shallow and completely replaces the previuos value of the changed variable.
 Any state is always owned by some specific component, and any data or UI derived from that state can only affect components "below" them in the tree.
+
+## Events
+* React events are named using camelCase, rather than lowercase.
+* With JSX you pass a function as the event handler, rather than a string.
+* When you define a component using an ES6 class, a common pattern is for an event handler to be a method on the class.
+
+```jsx
+// js
+<button onclick="activateLasers()">
+  Activate Lasers
+</button>
+
+// react
+// camel case 
+<button onClick={activateLasers}>
+  Activate Lasers
+</button>
+
+// js
+<a href="#" onclick="console.log('The link was clicked.'); return false">
+  Click me
+</a>
+
+// react
+function ActionLink() {
+  function handleClick(e) {
+    e.preventDefault();	 // explicitly called
+    console.log('The link was clicked.');
+  }
+
+  return (
+    <a href="#" onClick={handleClick}>
+      Click me
+    </a>
+  );
+}

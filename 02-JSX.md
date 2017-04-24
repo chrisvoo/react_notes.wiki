@@ -47,3 +47,13 @@ ReactDOM.render(
   document.getElementById('root')
 );
 ```
+
+if you haven't any IDs, use `index`:
+```jsx
+const todoItems = todos.map((todo, index) =>
+  // Only do this if items have no stable IDs
+  <li key={index}>
+    {todo.text}
+  </li>
+);
+```

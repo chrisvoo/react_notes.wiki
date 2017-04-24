@@ -5,3 +5,4 @@ Code Pens
 * [Composing components](http://codepen.io/chrisvoo/pen/KmwOmb)
 * [ES6 class with state](http://codepen.io/chrisvoo/pen/pPJPqE)
 * [Events](http://codepen.io/chrisvoo/pen/PmZRJr)
+* [Conditional rendering](https://codepen.io/chrisvoo/pen/xdEOLE)

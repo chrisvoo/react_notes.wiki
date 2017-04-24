@@ -32,10 +32,10 @@ and then `npm run build` will execute babel. The command inside scripts tell bab
     cd hello-world
 
 Inside that directory, you can run several commands:
- * npm start: starts the development server.
- * npm run build: bundles the app into static files for production.
- * npm test: starts the test runner.
- * npm run eject: removes this tool and copies build dependencies, configuration files 
+ * `npm start`: starts the development server.
+ * `npm run build`: bundles the app into static files for production.
+ * `npm test`: starts the test runner.
+ * `npm run eject`: removes this tool and copies build dependencies, configuration files 
    and scripts into the app directory. If you do this, you can’t go back!
 
-As soon as you save App.js, every updates it's rendered in your browser without the need to reload the page or restarting the server.
+As soon as you save `App.js`, every updates it's rendered in your browser without the need to reload the page or restarting the server.

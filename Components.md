@@ -104,3 +104,30 @@ ReactDOM.render(
     document.getElementById('root')
 );
 ```
+
+There are three things you should know about setState():
+1. Do Not Modify State Directly: 
+```jsx
+this.state.comment = 'Hello'; // wrong
+this.setState({comment: 'Hello'}); // correct
+```
+2.  State Updates May Be Asynchronous: because this.props and this.state may be updated asynchronously, you should not rely on their values for calculating the next state.
+```jsx
+// Wrong
+this.setState({
+  counter: this.state.counter + this.props.increment,
+});
+
+// Correct
+this.setState((prevState, props) => ({
+  counter: prevState.counter + props.increment
+}));
+// equivalent
+this.setState(function(prevState, props) {
+  return {
+    counter: prevState.counter + props.increment
+  };
+});
+```
+3. State Updates are Merged: when you call setState(), React merges the object you provide into the current state. The merging is shallow and completely replaces the previuos value of the changed variable.
+Any state is always owned by some specific component, and any data or UI derived from that state can only affect components "below" them in the tree.

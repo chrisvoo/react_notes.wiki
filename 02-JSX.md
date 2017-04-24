@@ -25,3 +25,25 @@ You should either use quotes (for string values) or curly braces (for expression
 const element = <div tabIndex="0"></div>;
 const element = <img src={user.avatarUrl}></img>;
 ```
+
+## Lists and keys
+You can build collections of elements and include them in JSX using curly braces {}. Keys help React identify which items have changed, are added, or are removed:
+```jsx
+function NumberList(props) {
+  const numbers = props.numbers;
+  const listItems = numbers.map((number) =>
+    <li key={number.toString()}>
+      {number}
+    </li>
+  );
+  return (
+    <ul>{listItems}</ul>
+  );
+}
+
+const numbers = [1, 2, 3, 4, 5];
+ReactDOM.render(
+  <NumberList numbers={numbers} />,
+  document.getElementById('root')
+);
+```

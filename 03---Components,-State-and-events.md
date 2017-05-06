@@ -138,7 +138,7 @@ In React, sharing state is accomplished by moving it up to the closest common an
 ## Events
 * React events are named using camelCase, rather than lowercase.
 * With JSX you pass a function as the event handler, rather than a string.
-* When you define a component using an ES6 class, a common pattern is for an event handler to be a method on the class ([see thi Pen](http://codepen.io/chrisvoo/pen/wdPazr))
+* When you define a component using an ES6 class, a common pattern is for an event handler to be a method on the class \([see thi Pen](http://codepen.io/chrisvoo/pen/wdPazr)\)
 
 ```jsx
 // js

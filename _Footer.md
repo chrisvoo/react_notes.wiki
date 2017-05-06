@@ -9,3 +9,4 @@ Code Pens
 * [Preventing component rendering](https://codepen.io/chrisvoo/pen/XRjKxK)
 * [Key usage example](https://codepen.io/chrisvoo/pen/gWwMJQ)
 * [Controlled component](https://codepen.io/chrisvoo/pen/ybaMKM)
+* [Shared state](http://codepen.io/chrisvoo/pen/wdPazr)
